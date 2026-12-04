@@ -15,7 +15,6 @@ header{
     
 }
 
-
 nav{
     font-size: 19px;
     height: 70px;
@@ -87,7 +86,7 @@ footer{
     float: left;
 }
 
-/*##### SOBREE ######*/
+/*##### SOBRE ######*/
 
 .fotosobre{
     width: 20%;
@@ -102,37 +101,36 @@ footer{
     float: left;
 }
 
-/*#### CONTATO ####*/
-#mapa{
-    padding-top: 70px;
+/* PÁGINA DE CADASTRO */
 
-}
-.info{
-    width: 50%;
-    height: auto;
-    margin: 50px 0px;
-    float: left;
 
-}
 
-#formulario{
-    width: 45%;
-    float: right;
-    margin: 50px 0px;
+#formulario {
+    max-width: 350px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 25px;
+    box-sizing: border-box;
 }
 
-#formulario label{
-    font-size: 18px;
+#formulario input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#formulario button {
+    width: 100%;
+    margin-top: 10px;
 }
 
 #formulario div input{
     width: 100%;
     height: 25px;
-    background-color: #fae5cc;
-    border: 1px solid #f2c085;
+    background-color: #e6e5e5;
+    border: 1px solid #050505;
 }
 
-#formulario textarea{
+/*#formulario textarea{
     width: 100%;
     height: 70px;
     background-color: #fae5cc;
@@ -140,27 +138,21 @@ footer{
     font-family: "Calibri", Helvetica, sans-serif;
     font-size: 16px;
     resize: none; /*SERVE PARA DESATIVAR O REDIMENCIONAMENTO DE ELEMENTOS */
-}
+
 
 #formulario .BOTAO{
-    width: 100px;
+    width: 100%;
     height: 30px;
-    color: white;
-    font-size: 14px;
+    color: rgb(236, 226, 226);
+    font-size: 17px;
     float: right;
     border-radius: 5px;
-    margin: 15px 0px 20px 15px;
+    margin: 20px 0px 20px 15px;
 }
 
-#ENVIAR{
-    background-color: darkgreen;
-    border-color: rgb(23, 54, 24);
-
-}
-
-#LIMPAR{
-    background-color: darkred;
-    border-color: rgb(129, 29, 29);
+#entrar{
+    background-color: #2a3c50;
+    border-color: rgb(0, 0, 0);
 
 }
 
